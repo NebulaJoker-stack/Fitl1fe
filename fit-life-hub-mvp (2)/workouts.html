@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workouts - FitLife Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">FitLife<span>Hub</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="workouts.html" class="nav-link active">Workouts</a></li>
+          <li><a href="nutrition.html" class="nav-link">Nutrition</a></li>
+          <li><a href="progress.html" class="nav-link">Progress</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="workouts-page">
+    <div class="container">
+      <section class="page-header">
+        <h1>Workout Library</h1>
+        <p>Explore our collection of workouts designed for all fitness levels.</p>
+      </section>
+
+      <section class="filter-section">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cardio">Cardio</button>
+          <button class="filter-btn" data-filter="strength">Strength</button>
+        </div>
+      </section>
+
+      <section class="workouts-grid">
+        <article class="workout-card" data-category="cardio">
+          <div class="workout-image cardio-bg">
+            <span class="workout-badge">Cardio</span>
+          </div>
+          <div class="workout-content">
+            <h3>HIIT Cardio Blast</h3>
+            <p>High-intensity interval training to maximize calorie burn and improve cardiovascular health.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 30 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> High</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="workout-card" data-category="strength">
+          <div class="workout-image strength-bg">
+            <span class="workout-badge">Strength</span>
+          </div>
+          <div class="workout-content">
+            <h3>Full Body Strength</h3>
+            <p>Compound movements targeting all major muscle groups for balanced strength development.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 45 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="workout-card" data-category="cardio">
+          <div class="workout-image cardio-bg">
+            <span class="workout-badge">Cardio</span>
+          </div>
+          <div class="workout-content">
+            <h3>Jump Rope Circuit</h3>
+            <p>Fun and effective jump rope routines to build endurance and coordination.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 20 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="workout-card" data-category="strength">
+          <div class="workout-image strength-bg">
+            <span class="workout-badge">Strength</span>
+          </div>
+          <div class="workout-content">
+            <h3>Upper Body Power</h3>
+            <p>Focus on chest, back, shoulders, and arms for upper body strength and definition.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 40 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> High</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="workout-card" data-category="cardio">
+          <div class="workout-image cardio-bg">
+            <span class="workout-badge">Cardio</span>
+          </div>
+          <div class="workout-content">
+            <h3>Low Impact Cardio</h3>
+            <p>Joint-friendly cardio workout perfect for beginners or recovery days.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 25 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> Low</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="workout-card" data-category="strength">
+          <div class="workout-image strength-bg">
+            <span class="workout-badge">Strength</span>
+          </div>
+          <div class="workout-content">
+            <h3>Core Crusher</h3>
+            <p>Intense core workout to build a strong, stable midsection and improve posture.</p>
+            <div class="workout-meta">
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 15 min</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> High</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2024 FitLife Hub. All rights reserved.</p>
+      <p class="footer-tagline">Your journey to a healthier you starts today.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
